@@ -1,7 +1,7 @@
 ```mermaid
 flowchart TD
 
-    subgraph T1["Tier 1: Brand & Policy Bruises (Acme Cloud)"]
+    subgraph T1["Tier 1: Brand & Policy Bruises"]
         A1[Untrusted Text / User Inputs]:::dark --> B1[Stage 1 Input Filter]:::blue
         B1 --> C1[LLM Context Window]:::blue
     end

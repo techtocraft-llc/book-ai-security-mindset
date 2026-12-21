@@ -5,7 +5,7 @@ flowchart TD
     C --> D["4. Delimited Context<br/>&lt;context source_id=...&gt;"]:::blue
     D --> E["5. Primary LLM<br/>llama3.2:3b"]:::blue
     E --> F["6. Stage 2 Grounding Check<br/>Source-Attribution Verification"]:::blue
-    F --> G["7. User UI / Acme Cloud Response"]:::green
+    F --> G["7. Customer UI / Grounded Response"]:::green
 
     classDef dark fill:#1e293b,stroke:#0f172a,color:#ffffff,stroke-width:2px;
     classDef blue fill:#eff6ff,stroke:#3b82f6,color:#1e3a8a,stroke-width:1.5px;

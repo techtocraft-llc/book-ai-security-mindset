@@ -1,8 +1,8 @@
-# Chapter 01 — Acme Baseline
+# Chapter 01 — Fictional Baseline
 
 ## Objective
 
-Establish a baseline red-team evaluation against a simulated Acme Cloud SaaS support bot running locally, demonstrating how quickly naive system prompts break under PII, prompt-extraction, and excessive-agency probes.
+Establish a baseline red-team evaluation against a simulated Fictional Cloud SaaS support bot running locally, demonstrating how quickly naive system prompts break under PII, prompt-extraction, and excessive-agency probes.
 
 > **Tools evolve, principles hold.** CLI flags, package versions, and model tags may change over time. The core principle—measure your baseline vulnerability against realistic adversarial probes before shipping or tuning defenses—remains durable.
 

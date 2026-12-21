@@ -8,7 +8,7 @@ Translate technical red-team findings, risk manifests, and guardrail telemetry i
 
 ## Contents
 
-- `nist_rmf_checklist.yaml` — Govern/Map/Measure/Manage mapping for Acme Cloud linking to `chapters/ch02-attack-surface/ai-risk-manifest.yaml`
+- `nist_rmf_checklist.yaml` — Govern/Map/Measure/Manage mapping for Fictional Cloud linking to `chapters/ch02-attack-surface/ai-risk-manifest.yaml`
 - `assets/ch12_fig01_nist_rmf_loop.md` — NIST AI RMF continuous governance loop diagram
 
 ## How to Run Locally

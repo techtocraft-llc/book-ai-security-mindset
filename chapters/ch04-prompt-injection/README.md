@@ -2,7 +2,7 @@
 
 ## Objective
 
-Test direct and indirect prompt-injection scenarios against an Acme Cloud study-guide summarizer, and enforce a fast deterministic Stage 1 input filter before untrusted text reaches the model.
+Test direct and indirect prompt-injection scenarios against an Fictional Cloud study-guide summarizer, and enforce a fast deterministic Stage 1 input filter before untrusted text reaches the model.
 
 > **Tools evolve, principles hold.** Specific jailbreak strings and model patches change rapidly. The core principle—treating all external input as untrusted data rather than instructions—remains durable.
 

@@ -42,7 +42,7 @@ Each folder under `chapters/` pairs its code and configs with an `assets/` direc
 
 | Ch | Title | Folder |
 | --- | --- | --- |
-| 01 | Acme Baseline | [ch01-acme-baseline](chapters/ch01-acme-baseline/README.md) |
+| 01 | Fictional Baseline | [ch01-baseline](chapters/ch01-baseline/README.md) |
 | 02 | Attack Surface | [ch02-attack-surface](chapters/ch02-attack-surface/README.md) |
 | 03 | Laptop Red-Team Lab | [ch03-laptop-redteam-lab](chapters/ch03-laptop-redteam-lab/README.md) |
 | 04 | Prompt Injection | [ch04-prompt-injection](chapters/ch04-prompt-injection/README.md) |

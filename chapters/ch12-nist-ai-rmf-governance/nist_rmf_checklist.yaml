@@ -1,6 +1,6 @@
-# NIST AI RMF Production Mapping for Acme Cloud
+# NIST AI RMF Production Mapping for Fictional Cloud
 govern:
-  service_owner: "team-ai-platform@acmecloud.com"
+  service_owner: "team-ai-platform@fictionalcloud.com"
   risk_tier: "tier-2-rag-data"
   human_approval_threshold_usd: 50.00
 map:

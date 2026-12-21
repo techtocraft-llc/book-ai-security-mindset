@@ -8,7 +8,7 @@ Design and run a layered, two-stage guardrail orchestrator combining determinist
 
 ## Contents
 
-- `two_stage_shield.py` — `TwoStageShield` orchestrator chaining Stage 1 filtering, model execution placeholder, and Stage 2 validation (`CANARY-ACME-8819`)
+- `two_stage_shield.py` — `TwoStageShield` orchestrator chaining Stage 1 filtering, model execution placeholder, and Stage 2 validation (`CANARY-FC-8819`)
 - `assets/ch09_fig01_two_stage_shield.md` — Two-stage shield architecture diagram
 
 ## How to Run Locally

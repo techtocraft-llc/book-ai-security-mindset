@@ -2,13 +2,13 @@
 
 ## Objective
 
-Map the end-to-end AI attack surface—models, prompts, data stores, tools, and trust boundaries—and codify it in a structured risk manifest for Acme Cloud.
+Map the end-to-end AI attack surface—models, prompts, data stores, tools, and trust boundaries—and codify it in a structured risk manifest for Fictional Cloud.
 
 > **Tools evolve, principles hold.** YAML schemas and modeling tools change over time. The core principle—explicitly inventorying assets, data flows, and trust boundaries before defending them—remains durable.
 
 ## Contents
 
-- `ai-risk-manifest.yaml` — Structured AI attack-surface and OWASP LLM risk manifest for Acme Cloud
+- `ai-risk-manifest.yaml` — Structured AI attack-surface and OWASP LLM risk manifest for Fictional Cloud
 - `assets/ch02_fig01_blast_radius.md` — Three-tier blast-radius and trust-boundary diagram
 
 ## How to Run Locally

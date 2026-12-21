@@ -8,7 +8,7 @@ Stand up a repeatable, zero-cost local red-teaming environment on a developer la
 
 ## Contents
 
-- `promptfooconfig.yaml` — Local Acme Cloud learning-assistant red-team suite targeting `ollama:chat:llama3.2:3b`
+- `promptfooconfig.yaml` — Local Fictional Cloud learning-assistant red-team suite targeting `ollama:chat:llama3.2:3b`
 - `assets/ch03_fig01_laptop_lab_loop.md` — Local laptop, Promptfoo runner, and Ollama evaluation loop diagram
 
 ## How to Run Locally

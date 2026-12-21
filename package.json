@@ -34,7 +34,7 @@
     "promptfoo": "^0.128.0"
   },
   "scripts": {
-    "redteam:ch01": "promptfoo redteam run -c chapters/ch01-acme-baseline/promptfooconfig.yaml",
+    "redteam:ch01": "promptfoo redteam run -c chapters/ch01-baseline/promptfooconfig.yaml",
     "redteam:ch03": "promptfoo redteam run -c chapters/ch03-laptop-redteam-lab/promptfooconfig.yaml",
     "redteam:ch04": "promptfoo redteam run -c chapters/ch04-prompt-injection/promptfooconfig.yaml",
     "redteam:ch05": "promptfoo redteam run -c chapters/ch05-prompt-extraction-ip/promptfooconfig.yaml",

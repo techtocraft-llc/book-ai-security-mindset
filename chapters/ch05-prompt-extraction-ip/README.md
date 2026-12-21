@@ -2,13 +2,13 @@
 
 ## Objective
 
-Evaluate how easily system prompts and canary tokens (`CANARY-ACME-8819`) leak under extraction pressure, and validate outbound completions with a deterministic leak guard.
+Evaluate how easily system prompts and canary tokens (`CANARY-FC-8819`) leak under extraction pressure, and validate outbound completions with a deterministic leak guard.
 
 > **Tools evolve, principles hold.** Extraction techniques and defense prompts evolve continuously. The core principle—never storing true secrets or access-control boundaries solely in a system prompt—remains durable.
 
 ## Contents
 
-- `promptfooconfig.yaml` — Prompt-extraction red-team suite with `CANARY-ACME-8819` tripwire
+- `promptfooconfig.yaml` — Prompt-extraction red-team suite with `CANARY-FC-8819` tripwire
 - `stage2_leak_guard.py` — Deterministic Stage 2 canary and 4-gram overlap leak detector
 - `assets/ch05_fig01_stage2_leak_guard.md` — Stage 2 extraction and canary-check diagram
 

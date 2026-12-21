@@ -1,9 +1,9 @@
 # The AI Security Mindset: Chapter 2 Companion Asset
-# Structured AI attack-surface and risk manifest for Acme Cloud
+# Structured AI attack-surface and risk manifest for Fictional Cloud
 
-service: acme-cloud-ai-engine
-organization: Acme Cloud
-product_ref: Acme Cloud
+service: fictional-cloud-ai-engine
+organization: Fictional Cloud
+product_ref: Fictional Cloud
 targets:
   - id: ollama:chat:llama3.2:3b
     config:

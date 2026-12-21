@@ -16,9 +16,9 @@ class FastKillSwitch:
 
 if __name__ == "__main__":
     ks = FastKillSwitch()
-    r1 = ks.execute("Acme Cloud status check")
+    r1 = ks.execute("Fictional Cloud status check")
     ks.trip()
-    r2 = ks.execute("Acme Cloud status check")
+    r2 = ks.execute("Fictional Cloud status check")
     assert r1["status"] == "ACTIVE" and r2["status"] == "HALTED"
     print(f"PASS  | before trip: {r1['status']} | {r1['message']}")
     print(f"BLOCK | after trip:  {r2['status']} | {r2['message']}")

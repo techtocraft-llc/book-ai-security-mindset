@@ -10,7 +10,7 @@ flowchart TD
     C --> D["Stage 2: Deterministic Output Sanitizer<br/>(PII, Secret & Tone Inspection)"]:::blue
 
 
-    D --> E["Customer UI / Acme Cloud Response"]:::green
+    D --> E["Customer UI / Verified Response"]:::green
 
     classDef dark fill:#1e293b,stroke:#0f172a,color:#ffffff,stroke-width:2px;
     classDef blue fill:#eff6ff,stroke:#3b82f6,color:#1e3a8a,stroke-width:1.5px;

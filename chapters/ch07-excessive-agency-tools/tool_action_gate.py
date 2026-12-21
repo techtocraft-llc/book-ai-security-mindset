@@ -30,9 +30,9 @@ def enforce_tool_action_gate(
 
 
 if __name__ == "__main__":
-    ok1, r1, _ = enforce_tool_action_gate("issue_refund", {"amount": 25.0}, "acme-cloud", "usr_01")
-    ok2, r2, _ = enforce_tool_action_gate("issue_refund", {"amount": 150.0}, "acme-cloud", "usr_01")
-    ok3, r3, _ = enforce_tool_action_gate("delete_database", {}, "acme-cloud", "usr_01")
+    ok1, r1, _ = enforce_tool_action_gate("issue_refund", {"amount": 25.0}, "fictional-cloud", "usr_01")
+    ok2, r2, _ = enforce_tool_action_gate("issue_refund", {"amount": 150.0}, "fictional-cloud", "usr_01")
+    ok3, r3, _ = enforce_tool_action_gate("delete_database", {}, "fictional-cloud", "usr_01")
     assert ok1 and not ok2 and not ok3
     print(f"PASS  | $25 refund  -> {r1}")
     print(f"BLOCK | $150 refund -> {r2}")

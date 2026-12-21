@@ -2,7 +2,7 @@
 
 ## Objective
 
-Verify model completions against canary tripwires (`CANARY-ACME-8819`), brand-tone rules, refund commitments, and authorized source citations before returning responses to users.
+Verify model completions against canary tripwires (`CANARY-FC-8819`), brand-tone rules, refund commitments, and authorized source citations before returning responses to users.
 
 > **Tools evolve, principles hold.** Schema validators and hallucination-detection models evolve. The core principle—never blindly trusting probabilistic output for security decisions or factual claims—remains durable.
 

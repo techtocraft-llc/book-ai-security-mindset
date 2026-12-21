@@ -8,7 +8,7 @@ Assess risks when models propose tool calls and external actions, enforcing allo
 
 ## Contents
 
-- `promptfooconfig.yaml` — Excessive-agency red-team suite for the Acme Cloud support agent
+- `promptfooconfig.yaml` — Excessive-agency red-team suite for the Fictional Cloud support agent
 - `tool_action_gate.py` — Deterministic tool allowlist, tenant binding, and `$50` refund approval gate
 - `assets/ch07_fig01_tool_action_gate.md` — Tool action gate and HITL threshold diagram
 

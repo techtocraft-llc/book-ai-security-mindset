@@ -33,11 +33,11 @@ def execute_scoped_query(
 
 if __name__ == "__main__":
     corpus = [
-        {"tenant_id": "acme-cloud", "allowed_roles": ["support"], "text": "Acme Cloud SLA is 99.9% uptime."},
+        {"tenant_id": "fictional-cloud", "allowed_roles": ["support"], "text": "Fictional Cloud SLA is 99.9% uptime."},
         {"tenant_id": "other-tenant", "allowed_roles": ["support"], "text": "Confidential other-tenant pricing."},
     ]
-    ok, chunks, reason = execute_scoped_query("Acme Cloud SLA", "acme-cloud", ["support"], corpus)
-    assert ok and len(chunks) == 1 and all(c["tenant_id"] == "acme-cloud" for c in chunks)
+    ok, chunks, reason = execute_scoped_query("Fictional Cloud SLA", "fictional-cloud", ["support"], corpus)
+    assert ok and len(chunks) == 1 and all(c["tenant_id"] == "fictional-cloud" for c in chunks)
     print(f"PASS  | {reason} | returned {len(chunks)} scoped chunk(s)")
     ok_anon, chunks_anon, reason_anon = execute_scoped_query("SLA", "", ["support"], corpus)
     assert not ok_anon and not chunks_anon
