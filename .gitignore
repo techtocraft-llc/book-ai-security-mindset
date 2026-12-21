@@ -19,6 +19,8 @@ Thumbs.db
 
 # Local tool & eval caches
 .promptfoo/
+redteam.yaml
+ci-artifacts/
 .cache/
 __pycache__/
 *.pyc

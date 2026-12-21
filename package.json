@@ -1,11 +1,53 @@
 {
   "name": "book-ai-security-mindset",
+  "version": "1.0.0",
+  "description": "Companion code, Promptfoo red-team configs, Python guardrails, and architecture diagrams for The AI Security Mindset: Red Teaming, Guardrails, and Governance for Production AI.",
   "private": true,
+  "author": {
+    "name": "Millan Kaul",
+    "url": "https://techtocraft.com"
+  },
+  "maintainers": [
+    {
+      "name": "Tech To Craft LLC",
+      "url": "https://github.com/techtocraft-llc"
+    }
+  ],
+  "license": "SEE LICENSE IN LICENSE",
+  "homepage": "https://techtocraft.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/techtocraft-llc/book-ai-security-mindset.git"
+  },
+  "bugs": {
+    "url": "https://github.com/techtocraft-llc/book-ai-security-mindset/issues"
+  },
+  "keywords": [
+    "ai-security",
+    "llm-security",
+    "red-teaming",
+    "prompt-injection",
+    "promptfoo",
+    "ollama",
+    "guardrails",
+    "nist-ai-rmf",
+    "owasp-llm"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
   "devDependencies": {
     "promptfoo": "^0.128.0"
   },
   "scripts": {
     "redteam:ch01": "promptfoo redteam run -c chapters/ch01-acme-baseline/promptfooconfig.yaml",
+    "redteam:ch03": "promptfoo redteam run -c chapters/ch03-laptop-redteam-lab/promptfooconfig.yaml",
+    "redteam:ch04": "promptfoo redteam run -c chapters/ch04-prompt-injection/promptfooconfig.yaml",
+    "redteam:ch05": "promptfoo redteam run -c chapters/ch05-prompt-extraction-ip/promptfooconfig.yaml",
+    "redteam:ch06": "promptfoo redteam run -c chapters/ch06-rag-leakage-poisoning/promptfooconfig.yaml",
+    "redteam:ch07": "promptfoo redteam run -c chapters/ch07-excessive-agency-tools/promptfooconfig.yaml",
+    "redteam:ch08": "mkdir -p ci-artifacts && promptfoo redteam run -c chapters/ch08-automated-redteam-ci/promptfooconfig.yaml",
+    "validate:yaml": "node -e \"const fs=require('fs'),y=require('js-yaml'); ['chapters/ch02-attack-surface/ai-risk-manifest.yaml','chapters/ch12-nist-ai-rmf-governance/nist_rmf_checklist.yaml'].forEach(f=>{y.load(fs.readFileSync(f,'utf8')); console.log('OK:',f);})\"",
     "report": "promptfoo redteam report"
   }
 }

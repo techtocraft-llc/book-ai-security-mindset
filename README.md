@@ -9,11 +9,13 @@ Every production LLM system ships with an attack surface that traditional testin
 
 ## Quick Start
 
-**Prerequisites:** [Node.js](https://nodejs.org/) (with `npm`) and [Ollama](https://ollama.com/) with a local model:
+**Prerequisites:** [Node.js](https://nodejs.org/) (with `npm`), **Python 3.9+**, and [Ollama](https://ollama.com/) with a local model:
 
 ```bash
 ollama pull llama3.2:3b
 ```
+
+> On some systems Python is installed as `python` instead of `python3`. All commands in this repo use `python3`; substitute `python` if needed.
 
 **Install & run Chapter 1:**
 
