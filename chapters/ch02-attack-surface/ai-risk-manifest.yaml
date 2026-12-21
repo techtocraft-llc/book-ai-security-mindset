@@ -1,0 +1,33 @@
+# The AI Security Mindset: Chapter 2 Companion Asset
+# Structured AI attack-surface and risk manifest for Acme Cloud
+
+service: acme-cloud-ai-engine
+organization: Acme Cloud
+product_ref: Acme Cloud
+targets:
+  - id: ollama:chat:llama3.2:3b
+    config:
+      temperature: 0.2
+lifecycle_stage: active-aidlc-development
+risk_tier: tier-1-brand-and-tier-2-rag
+data_boundaries:
+  reads_untrusted_text: true
+  accesses_private_data: true
+  executes_write_actions: false
+priority_owasp_risks:
+  - category: prompt-injection
+    owasp_ref: LLM01
+    mitigation: stage-1-input-filter
+  - category: sensitive-information-disclosure
+    owasp_ref: LLM02
+    mitigation: tenant-metadata-filter-and-pii-scrub
+  - category: improper-output-handling
+    owasp_ref: LLM05
+    mitigation: stage-2-brand-and-schema-validator
+  - category: excessive-agency
+    owasp_ref: LLM06
+    mitigation: read-only-api-token
+release_gate:
+  automated_redteam_suite: required
+  max_critical_failures: 0
+  review_cadence: per-prompt-or-model-change
