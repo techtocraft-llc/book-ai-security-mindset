@@ -25,6 +25,15 @@ npm run redteam:ch01
 npm run report
 ```
 
+### Optional: Run Ollama via Docker
+
+If you prefer running Ollama inside a container instead of installing it natively:
+
+```bash
+docker run -d --name ollama -p 11434:11434 -v ollama:/root/.ollama ollama/ollama
+docker exec -it ollama ollama pull llama3.2:3b
+```
+
 Additional chapter lab scripts will be added to `package.json` as each chapter is published.
 
 ## Repository Layout
