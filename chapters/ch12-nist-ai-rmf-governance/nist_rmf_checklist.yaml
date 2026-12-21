@@ -1,0 +1,18 @@
+# NIST AI RMF Production Mapping for Acme Cloud
+govern:
+  service_owner: "team-ai-platform@acmecloud.com"
+  risk_tier: "tier-2-rag-data"
+  human_approval_threshold_usd: 50.00
+map:
+  manifest_path: "chapters/ch02-attack-surface/ai-risk-manifest.yaml"
+  owasp_covered: ["LLM01", "LLM02", "LLM05", "LLM06", "LLM07"]
+measure:
+  ci_gate_tool: "promptfoo@0.128.0"
+  ci_targets: ["ollama:chat:llama3.2:3b"]
+  max_allowed_critical_failures: 0
+manage:
+  defense_architecture: "two-stage-shield"
+  stage1_input_filter: "enabled"
+  stage2_output_sanitizer: "enabled"
+  fail_closed_mode: true
+  kill_switch_ready: true
