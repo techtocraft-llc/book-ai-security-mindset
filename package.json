@@ -1,0 +1,11 @@
+{
+  "name": "book-ai-security-mindset",
+  "private": true,
+  "devDependencies": {
+    "promptfoo": "^0.128.0"
+  },
+  "scripts": {
+    "redteam:ch01": "promptfoo redteam run -c chapters/ch01-acme-baseline/promptfooconfig.yaml",
+    "report": "promptfoo redteam report"
+  }
+}

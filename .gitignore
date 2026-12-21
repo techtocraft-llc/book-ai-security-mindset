@@ -1,0 +1,25 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Logs, drafts, and temp files
+*.log
+*.pages
+*.tmp
+
+# Local tool & eval caches
+.promptfoo/
+.cache/
+__pycache__/
+*.pyc
+.pytest_cache/

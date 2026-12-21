@@ -1,0 +1,30 @@
+All Rights Reserved — Companion Repository License
+
+Copyright (c) 2027 Tech To Craft LLC. All Rights Reserved.
+
+This repository accompanies the book "The AI Security Mindset: Red Teaming,
+Guardrails, and Governance for Production AI" by Millan Kaul (Tech To Craft LLC).
+
+LIMITED PERMITTED USE
+Readers who purchase or reference "The AI Security Mindset" are granted a
+limited, non-exclusive, non-transferable, revocable license to view, clone, and
+run the code, prompts, and YAML configurations in this repository locally for
+personal, educational, and internal defensive evaluation purposes only.
+
+PROHIBITED USES
+Without prior written permission from Tech To Craft LLC, you may not:
+- Redistribute, sublicense, sell, rent, lease, or republish this repository or
+  any substantial portion of its contents.
+- Incorporate any book prose, diagrams, screenshots, prompts, configurations, or
+  code from this repository into competing commercial products, training
+  materials, courses, or books.
+- Remove or alter any copyright, trademark, or attribution notices.
+
+WARRANTY DISCLAIMER
+THE SOFTWARE, CONFIGURATIONS, PROMPTS, AND MATERIALS IN THIS REPOSITORY ARE
+PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING
+BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL TECH TO CRAFT LLC OR THE AUTHOR
+BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF
+CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH THE
+REPOSITORY OR THE USE OR OTHER DEALINGS IN THE MATERIALS.
