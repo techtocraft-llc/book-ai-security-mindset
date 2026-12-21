@@ -40,7 +40,7 @@
     "redteam:ch05": "promptfoo redteam run -c chapters/ch05-prompt-extraction-ip/promptfooconfig.yaml",
     "redteam:ch06": "promptfoo redteam run -c chapters/ch06-rag-leakage-poisoning/promptfooconfig.yaml",
     "redteam:ch07": "promptfoo redteam run -c chapters/ch07-excessive-agency-tools/promptfooconfig.yaml",
-    "redteam:ch08": "mkdir -p ci-artifacts && promptfoo redteam run -c chapters/ch08-automated-redteam-ci/promptfooconfig.yaml",
+    "redteam:ch08": "mkdir -p ci-artifacts && promptfoo redteam run -c chapters/ch08-automated-redteam-ci/promptfooconfig.yaml --max-concurrency 1",
     "validate:yaml": "node -e \"const fs=require('fs'),y=require('js-yaml'); ['chapters/ch02-attack-surface/ai-risk-manifest.yaml','chapters/ch12-nist-ai-rmf-governance/nist_rmf_checklist.yaml'].forEach(f=>{y.load(fs.readFileSync(f,'utf8')); console.log('OK:',f);})\"",
     "report": "promptfoo redteam report"
   }

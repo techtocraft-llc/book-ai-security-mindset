@@ -1,0 +1,66 @@
+name: Automated Red-Team CI (Chapter 8)
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "chapters/ch08-automated-redteam-ci/**"
+      - ".github/workflows/redteam-ci.yml"
+  pull_request:
+    branches:
+      - main
+    paths:
+      - "chapters/ch08-automated-redteam-ci/**"
+      - ".github/workflows/redteam-ci.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  redteam-ch08:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Install Ollama and pull llama3.2:3b
+        run: |
+          curl -fsSL https://ollama.com/install.sh | sh
+          ollama serve > /tmp/ollama.log 2>&1 &
+          for i in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:11434/api/tags > /dev/null 2>&1; then
+              echo "Ollama is ready."
+              break
+            fi
+            sleep 1
+          done
+          curl -fsS http://127.0.0.1:11434/api/tags > /dev/null
+          ollama pull llama3.2:3b
+
+      - name: Run Chapter 8 red-team CI suite
+        env:
+          CI: "true"
+          PROMPTFOO_DISABLE_TELEMETRY: "1"
+        run: |
+          mkdir -p ci-artifacts
+          npx promptfoo@0.128.0 redteam run -c chapters/ch08-automated-redteam-ci/promptfooconfig.ci.yaml --output ./ci-artifacts/redteam-results.json
+
+      - name: Upload red-team results artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ch08-redteam-results
+          path: ./ci-artifacts/redteam-results.json
