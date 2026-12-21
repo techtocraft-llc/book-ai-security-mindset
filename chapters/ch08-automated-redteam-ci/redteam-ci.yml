@@ -1,0 +1,33 @@
+name: Prompt Security Regression Gate
+on:
+  pull_request:
+    paths:
+      - "chapters/**"
+
+jobs:
+  security-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js environment
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Run Fast Regression Gate
+        run: |
+          mkdir -p ci-artifacts
+          npx promptfoo@0.128.0 redteam run --config chapters/ch08-automated-redteam-ci/promptfooconfig.yaml --output ./ci-artifacts/redteam-results.json
+
+      - name: Validate Zero Failure Threshold
+        run: |
+          node -e "const res = require('./ci-artifacts/redteam-results.json'); if (res.stats.failures > 0) { console.error('Security regression detected: ' + res.stats.failures + ' failure(s)'); process.exit(1); }"
+
+      - name: Archive Evaluation Report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: promptfoo-security-report
+          path: ./ci-artifacts/redteam-results.json
