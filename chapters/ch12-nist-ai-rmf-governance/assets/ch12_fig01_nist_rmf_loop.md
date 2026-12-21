@@ -1,11 +1,14 @@
 ```mermaid
 flowchart TD
-    A["1. Govern: Ownership & Policies<br/>Define Roles, Tiers & HITL Caps"]:::dark --> B["2. Map: Risk Context<br/>Codify ai-risk-manifest.yaml"]:::blue
-    B --> C["3. Measure: Continuous Testing<br/>Promptfoo CI Regression Gates"]:::blue
-    C --> D{"3.1 Regression Gate Check<br/>0 Failures Allowed"}:::neutral
-    D -->|3.1a Regression Found| E["Block Merge & Alert SecOps"]:::red
-    D -->|3.1b Tests Passed| F["4. Manage: Production Shield<br/>Stage 1, Stage 2 & Kill Switch"]:::green
-    F -->|Telemetry Feedback| A
+    G["⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀<b>GOVERN⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</b><br/>Ownership - Risk Tiers - HITL Approval Caps"]:::green
+  
+    G --> M1["<b>⠀⠀⠀⠀MAP</b><br/>ai-risk-manifest.yaml<br/>Attack Surface & Blast Radius"]:::blue
+    G --> M2["<b>⠀⠀⠀⠀MEASURE</b><br/>Promptfoo CI Gates<br/>Canary & Eval Receipts"]:::blue
+    G --> M3["<b>⠀⠀⠀⠀MANAGE</b><br/>Two-Stage Shield<br/>Kill Switch & SEV Playbook"]:::blue
+
+    M1 --> F["⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀<b>FOUNDATION⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</b><br/>Visibility - Tenant - Isolation - I/O - Filters - Telemetry"]:::dark
+    M2 --> F
+    M3 --> F
 
     classDef dark fill:#1e293b,stroke:#0f172a,color:#ffffff,stroke-width:2px;
     classDef blue fill:#eff6ff,stroke:#3b82f6,color:#1e3a8a,stroke-width:1.5px;
