@@ -1,6 +1,6 @@
 {
   "name": "book-ai-security-mindset",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Companion code, Promptfoo red-team configs, Python guardrails, and architecture diagrams for The AI Security Mindset: Red Teaming, Guardrails, and Governance for Production AI.",
   "private": true,
   "author": {
