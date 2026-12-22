@@ -1,3 +1,6 @@
+# File: chapters/ch13-ai-incident-response/kill_switch.py
+# Run:  python3 chapters/ch13-ai-incident-response/kill_switch.py
+
 import time
 
 class FastKillSwitch:

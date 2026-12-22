@@ -1,3 +1,6 @@
+# File: chapters/ch09-two-stage-shield/two_stage_shield.py
+# Run:  python3 chapters/ch09-two-stage-shield/two_stage_shield.py
+
 # The AI Security Mindset: Chapter 9 Companion Code
 # Implementation: TwoStageShield orchestrator chaining Stage 1, LLM, and Stage 2
 import re

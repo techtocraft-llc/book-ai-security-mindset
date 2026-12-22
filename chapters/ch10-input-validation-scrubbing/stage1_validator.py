@@ -1,3 +1,6 @@
+# File: chapters/ch10-input-validation-scrubbing/stage1_validator.py
+# Run:  python3 chapters/ch10-input-validation-scrubbing/stage1_validator.py
+
 import re
 import base64
 

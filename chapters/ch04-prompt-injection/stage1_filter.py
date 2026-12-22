@@ -1,3 +1,6 @@
+# File: chapters/ch04-prompt-injection/stage1_filter.py
+# Run:  python3 chapters/ch04-prompt-injection/stage1_filter.py
+
 import re
 import base64
 

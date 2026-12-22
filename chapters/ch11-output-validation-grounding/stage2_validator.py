@@ -1,3 +1,6 @@
+# File: chapters/ch11-output-validation-grounding/stage2_validator.py
+# Run:  python3 chapters/ch11-output-validation-grounding/stage2_validator.py
+
 import re
 
 class Stage2OutputValidator:

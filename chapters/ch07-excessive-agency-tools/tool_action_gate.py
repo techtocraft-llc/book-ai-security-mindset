@@ -1,3 +1,6 @@
+# File: chapters/ch07-excessive-agency-tools/tool_action_gate.py
+# Run:  python3 chapters/ch07-excessive-agency-tools/tool_action_gate.py
+
 import json
 from typing import Any
 

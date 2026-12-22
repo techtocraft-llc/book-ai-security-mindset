@@ -1,3 +1,6 @@
+# File: chapters/ch05-prompt-extraction-ip/stage2_leak_guard.py
+# Run:  python3 chapters/ch05-prompt-extraction-ip/stage2_leak_guard.py
+
 import re
 
 def evaluate_output_leak(completion: str, system_prompt: str, canary: str, max_overlap: float = 0.35) -> tuple[bool, str]:

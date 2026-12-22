@@ -1,3 +1,6 @@
+# File: chapters/ch06-rag-leakage-poisoning/tenant_retrieval_gate.py
+# Run:  python3 chapters/ch06-rag-leakage-poisoning/tenant_retrieval_gate.py
+
 from typing import Optional
 
 def execute_scoped_query(
