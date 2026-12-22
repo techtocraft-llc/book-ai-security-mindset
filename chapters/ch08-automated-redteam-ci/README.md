@@ -12,6 +12,7 @@ Automate adversarial evaluation inside pull-request CI pipelines so prompt, mode
 - `promptfooconfig.ci.yaml` — Lightweight CI variant (`numTests: 1`, `strategies: [basic]`) executed by `.github/workflows/redteam-ci.yml` on CPU runners
 - `redteam-ci.yml` — Reference GitHub Actions workflow template enforcing a zero-failure regression gate (for readers to adapt into their own repositories)
 - `assets/ch08_fig01_ci_regression_gate.md` — Automated PR security regression gate diagram
+- `assets/ch08_fig02_ci_actions_run.png` — GitHub Actions CI run capture
 
 ## How to Run Locally
 
