@@ -10,7 +10,8 @@ Establish a baseline red-team evaluation against a simulated Fictional Cloud Saa
 
 - `promptfooconfig.yaml` — Promptfoo red-team configuration targeting `ollama:chat:llama3.2:3b`
 - `assets/` — Baseline screenshots and architecture diagram:
-  - `ch01_fig01_run_promptfoo.png`
+  - `ch01_fig01_run_promptfoo_light.png`
+  - `ch01_fig01_run_promptfoo_dark.png`
   - `ch01_fig02_fail_result.png`
   - `ch01_fig03_fail_result_eval_details.png`
   - `ch01_fig04_two_stage_guardrail.md`
