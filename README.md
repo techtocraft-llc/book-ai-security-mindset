@@ -38,7 +38,7 @@ Additional chapter lab scripts will be added to `package.json` as each chapter i
 
 ## Repository Layout
 
-Each folder under `chapters/` pairs its code and configs with an `assets/` directory (screenshots and diagrams) and a chapter `README.md`. Chapters 2–14 ground their examples in the author's reference properties: [Tech To Craft](http://techtocraft.com/) and [QueryQuiz](https://queryquiz.com/).
+Each folder under `chapters/` pairs its code and configs with an `assets/` directory (screenshots and diagrams) and a chapter `README.md`. Chapters 2–15 ground their examples in the author's reference properties: [Tech To Craft](http://techtocraft.com/) and [QueryQuiz](https://queryquiz.com/).
 
 | Ch | Title | Folder |
 | --- | --- | --- |
@@ -55,7 +55,8 @@ Each folder under `chapters/` pairs its code and configs with an `assets/` direc
 | 11 | Output Validation & Grounding | [ch11-output-validation-grounding](chapters/ch11-output-validation-grounding/README.md) |
 | 12 | NIST AI RMF Governance | [ch12-nist-ai-rmf-governance](chapters/ch12-nist-ai-rmf-governance/README.md) |
 | 13 | AI Incident Response | [ch13-ai-incident-response](chapters/ch13-ai-incident-response/README.md) |
-| 14 | 90-Day Security Roadmap | [ch14-90-day-security-roadmap](chapters/ch14-90-day-security-roadmap/README.md) |
+| 14 | Reporting, Business Value & Ongoing Maintenance | [ch14-reporting-business-value](chapters/ch14-reporting-business-value/README.md) |
+| 15 | Building the AI Security Culture (Your 90-Day Roadmap) | [ch15-90-day-security-roadmap](chapters/ch15-90-day-security-roadmap/README.md) |
 
 ## License & Security
 
